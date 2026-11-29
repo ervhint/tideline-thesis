@@ -783,9 +783,9 @@
   "share": 0.9358447612352597
  },
  "nearRevenue": {
-  "bps": 3.8100801072541133,
-  "from": "2026-10-29",
-  "to": "2026-11-27",
+  "bps": 3.716069302183456,
+  "from": "2026-10-30",
+  "to": "2026-11-28",
   "source": "DefiLlama revenue ÷ volume, all Intents (data/published/model_inputs.json)",
   "buyback": {
    "share": 1,

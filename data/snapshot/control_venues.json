@@ -1,5 +1,5 @@
 {
- "pulledAt": "2026-11-29T03:23:26.344Z",
+ "pulledAt": "2026-11-29T04:23:19.355Z",
  "source": "DefiLlama aggregators/<slug> dailyVolume, from 2025-08-01",
  "venues": {
   "1inch-swap": {
@@ -5826,6 +5826,10 @@
     {
      "day": "2026-11-27",
      "volume": 119038155
+    },
+    {
+     "day": "2026-11-28",
+     "volume": 88817496
     }
    ]
   },
