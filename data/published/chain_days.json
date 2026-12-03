@@ -3777,9 +3777,73 @@
     "readShare": 1,
     "digest": "3fa13f12cee2b5d23320f96b8039e152567fcb05828e8b023334f1d47bb35948"
    }
+  },
+  {
+   "day": "2026-12-02",
+   "swaps": 21181,
+   "tokenDiffSwaps": 380,
+   "transferSwaps": 20801,
+   "usd": 38117579.33,
+   "tokenDiffUsd": 8947.37,
+   "tokenDiffShareOfSwaps": 0.017940607147915583,
+   "tokenDiffShareOfUsd": 0.0002347308028807086,
+   "unpricedSwaps": 3640,
+   "byBucket": {
+    "0-1k": {
+     "swaps": 15253,
+     "usd": 1734158.94
+    },
+    "1k-10k": {
+     "swaps": 1713,
+     "usd": 5796232.69
+    },
+    "10k-100k": {
+     "swaps": 499,
+     "usd": 14119993.2
+    },
+    "100k+": {
+     "swaps": 76,
+     "usd": 16467194.5
+    },
+    "unpriced": {
+     "swaps": 3640,
+     "usd": 0
+    }
+   },
+   "namedShareOfTokenDiffUsd": 0.7531509259145424,
+   "topReferrals": [
+    {
+     "referral": "1click-aurora-widget-cmpzffi5j00c60bjo87zaqlvh",
+     "usd": 6690.31
+    },
+    {
+     "referral": "1click-unknown",
+     "usd": 2208.65
+    },
+    {
+     "referral": "1click-swapkit",
+     "usd": 46.56
+    },
+    {
+     "referral": "solver-multichain-assets-rebalancing",
+     "usd": 0.89
+    },
+    {
+     "referral": "solver-private-liquidity-cex-v2-prod-rebalancing",
+     "usd": 0.49
+    }
+   ],
+   "solvers": 14,
+   "fillers": 24,
+   "census": {
+    "listed": 86988,
+    "read": 86988,
+    "readShare": 1,
+    "digest": "111f04abb6910630a1a299162f3849335ccccbda9c653151184ce960c6c3476b"
+   }
   }
  ],
  "firstDay": "2026-10-04",
- "lastDay": "2026-12-01",
+ "lastDay": "2026-12-02",
  "gaps": []
 }
