@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T04:23:23.802Z",
+ "asOf": "2026-12-04T06:23:29.391Z",
  "prereg": "PREREG.md",
  "snapshotLastDay": "2026-12-03",
  "readings": [
@@ -404,20 +404,20 @@
   "query": "analysis/realised_cost.mjs solverConcentrationChain → data/published/fee_trace.json"
  },
  "vstar": {
-  "todayUsd": 4236907960,
-  "priceUsd": 3.33,
+  "todayUsd": 4547174120,
+  "priceUsd": 3.27,
   "at16": {
-   "low": 10227651368.368965,
-   "mid": 15113893467.783026,
-   "high": 43416650776.87298
+   "low": 10048865093.634468,
+   "mid": 14209209116.438354,
+   "high": 42657698308.28843
   },
   "at25": {
-   "low": 16109725898.295345,
-   "mid": 23806118555.725628,
-   "high": 68386212850.44599
+   "low": 15825073111.87695,
+   "mid": 22376832710.394913,
+   "high": 67177854237.55731
   },
-  "multiple16": 3.5671989126200008,
-  "multiple25": 5.618748101321896
+  "multiple16": 3.1248438571862636,
+  "multiple25": 4.921041534779608
  },
  "notes": {
   "llamaLastDay": "2026-12-03",
@@ -440,7 +440,7 @@
    "One reading points Bullish: revenue has risen over each of the last three months. The DefiLlama figures come from a dataset nobody can re-run for free. Pricing Power is not settled: the data cannot yet say whether raising a fee helps or hurts revenue.",
    "Not measured because flow went private: Solver Competition and Largest Integrator. The Confidential Intents treasury, a bridge to a private chain, carried 100% of the USD counted over the last 7 frozen days and 94% over the last 30. Side figures that set no reading: other accounts' funds going into it were 100% of the flow we can see (7 of 7 days read), top 3 solvers hold 84% of public swaps and SwapKit 78% of visible app fees.",
    "Fewer public swaps is not less demand: swaps that move to the private chain leave the public record either way. Hidden: fees on confidential swaps, which solver filled them, and any flow that stays shielded.",
-   "With all revenue spent on buybacks, monthly volume must reach about 3.6x today's level to cover the 1.6% issuance plan (passed its vote, not in force yet), or 5.6x if issuance stays at 2.5%."
+   "With all revenue spent on buybacks, monthly volume must reach about 3.1x today's level to cover the 1.6% issuance plan (passed its vote, not in force yet), or 4.9x if issuance stays at 2.5%."
   ]
  }
 }
