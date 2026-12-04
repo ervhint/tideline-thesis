@@ -1,274 +1,274 @@
 {
- "from": "2026-11-03",
- "to": "2026-12-02",
+ "from": "2026-11-04",
+ "to": "2026-12-03",
  "days": 30,
- "routes": 5237,
- "swaps": 663604,
- "usd": 1196021824.8699949,
+ "routes": 5240,
+ "swaps": 681421,
+ "usd": 1294351071.7699957,
  "byStatus": {
   "both": {
-   "swaps": 270093,
-   "usd": 496341367.7799992,
-   "swapShare": 0.4070093007275423,
-   "usdShare": 0.4149935707351749
+   "swaps": 274382,
+   "usd": 558574970.439999,
+   "swapShare": 0.4026614970774308,
+   "usdShare": 0.43154827358867975
   },
   "one": {
-   "swaps": 325334,
-   "usd": 699680457.0899956,
-   "swapShare": 0.4902532233078764,
-   "usdShare": 0.585006429264825
+   "swaps": 334661,
+   "usd": 735776101.3299967,
+   "swapShare": 0.4911222284021185,
+   "usdShare": 0.5684517264113202
   },
   "none": {
-   "swaps": 68177,
+   "swaps": 72378,
    "usd": 0,
-   "swapShare": 0.10273747596458128,
+   "swapShare": 0.10621627452045064,
    "usdShare": 0
   }
  },
  "largest": [
   {
-   "route": "USDT (Ethereum) to USDT (Tron)",
-   "status": "one",
-   "swaps": 15984,
-   "usd": 87897699.32000001,
-   "share": 0.07349171853912809,
-   "swapShare": 0.024086654088884333
-  },
-  {
    "route": "USDT (Tron) to NBTC (NEAR)",
    "status": "one",
-   "swaps": 3495,
-   "usd": 80120860.62,
-   "share": 0.06698946369871552,
-   "swapShare": 0.00526669519773841
+   "swaps": 4086,
+   "usd": 90721526.26,
+   "share": 0.07009035511203339,
+   "swapShare": 0.0059962930405725685
+  },
+  {
+   "route": "USDT (Ethereum) to USDT (Tron)",
+   "status": "one",
+   "swaps": 15453,
+   "usd": 85500075.97000001,
+   "share": 0.06605632570233098,
+   "swapShare": 0.02267761046401564
   },
   {
    "route": "USDT (Ethereum) to NBTC (NEAR)",
    "status": "both",
-   "swaps": 4914,
-   "usd": 73489512.91999999,
-   "share": 0.06144495977570321,
-   "swapShare": 0.007405018655704305
-  },
-  {
-   "route": "USDT (Tron) to USDT (Ethereum)",
-   "status": "one",
-   "swaps": 6108,
-   "usd": 71193722.45,
-   "share": 0.05952543755440133,
-   "swapShare": 0.009204284482914509
+   "swaps": 5876,
+   "usd": 85054601.43999998,
+   "share": 0.06571215746257292,
+   "swapShare": 0.008623156609496918
   },
   {
    "route": "USDC (Ethereum) to NBTC (NEAR)",
    "status": "both",
-   "swaps": 6564,
-   "usd": 70851751.90999997,
-   "share": 0.059239514226842316,
-   "swapShare": 0.009891441281246045
-  },
-  {
-   "route": "USDC (Ethereum) to USDT (Tron)",
-   "status": "one",
-   "swaps": 8792,
-   "usd": 60395496.8,
-   "share": 0.05049698554335734,
-   "swapShare": 0.01324886528712907
-  },
-  {
-   "route": "NBTC (NEAR) to USDT (Tron)",
-   "status": "one",
-   "swaps": 12584,
-   "usd": 41204932.6,
-   "share": 0.03445165610124121,
-   "swapShare": 0.018963116557464993
-  },
-  {
-   "route": "USDT (Tron) to USDC (Ethereum)",
-   "status": "one",
-   "swaps": 2214,
-   "usd": 23275370.88,
-   "share": 0.019460657319133774,
-   "swapShare": 0.0033363270866360057
-  },
-  {
-   "route": "NBTC (NEAR) to USDT (Ethereum)",
-   "status": "both",
-   "swaps": 2751,
-   "usd": 22861572.019999996,
-   "share": 0.01911467796374452,
-   "swapShare": 0.00414554463203959
-  },
-  {
-   "route": "NBTC (NEAR) to WBTC (Ethereum)",
-   "status": "both",
-   "swaps": 527,
-   "usd": 20370883.379999995,
-   "share": 0.01703220037996737,
-   "swapShare": 0.0007941483173699977
-  }
- ],
- "largestOneSide": [
-  {
-   "route": "USDT (Ethereum) to USDT (Tron)",
-   "status": "one",
-   "swaps": 15984,
-   "usd": 87897699.32000001,
-   "share": 0.07349171853912809,
-   "swapShare": 0.024086654088884333
-  },
-  {
-   "route": "USDT (Tron) to NBTC (NEAR)",
-   "status": "one",
-   "swaps": 3495,
-   "usd": 80120860.62,
-   "share": 0.06698946369871552,
-   "swapShare": 0.00526669519773841
+   "swaps": 7641,
+   "usd": 82737042.61999997,
+   "share": 0.06392163951844916,
+   "swapShare": 0.011213332139749142
   },
   {
    "route": "USDT (Tron) to USDT (Ethereum)",
    "status": "one",
-   "swaps": 6108,
-   "usd": 71193722.45,
-   "share": 0.05952543755440133,
-   "swapShare": 0.009204284482914509
+   "swaps": 5672,
+   "usd": 69110973.52,
+   "share": 0.05339430315879625,
+   "swapShare": 0.008323782213932356
   },
   {
    "route": "USDC (Ethereum) to USDT (Tron)",
    "status": "one",
-   "swaps": 8792,
-   "usd": 60395496.8,
-   "share": 0.05049698554335734,
-   "swapShare": 0.01324886528712907
+   "swaps": 8677,
+   "usd": 59136095.96,
+   "share": 0.04568783327009784,
+   "swapShare": 0.012733684462322118
   },
   {
    "route": "NBTC (NEAR) to USDT (Tron)",
    "status": "one",
-   "swaps": 12584,
-   "usd": 41204932.6,
-   "share": 0.03445165610124121,
-   "swapShare": 0.018963116557464993
+   "swaps": 12764,
+   "usd": 42658880.93999999,
+   "share": 0.032957736019536756,
+   "swapShare": 0.01873144502444157
+  },
+  {
+   "route": "NBTC (NEAR) to USDT (Ethereum)",
+   "status": "both",
+   "swaps": 2908,
+   "usd": 27460447.839999992,
+   "share": 0.021215610230421067,
+   "swapShare": 0.004267552658341906
   },
   {
    "route": "USDT (Tron) to USDC (Ethereum)",
    "status": "one",
-   "swaps": 2214,
-   "usd": 23275370.88,
-   "share": 0.019460657319133774,
-   "swapShare": 0.0033363270866360057
+   "swaps": 2163,
+   "usd": 23348320.369999997,
+   "share": 0.01803863022886959,
+   "swapShare": 0.0031742491059124976
+  },
+  {
+   "route": "NBTC (NEAR) to WBTC (Ethereum)",
+   "status": "both",
+   "swaps": 619,
+   "usd": 23160637.229999993,
+   "share": 0.017893628502449764,
+   "swapShare": 0.0009083958375218844
+  }
+ ],
+ "largestOneSide": [
+  {
+   "route": "USDT (Tron) to NBTC (NEAR)",
+   "status": "one",
+   "swaps": 4086,
+   "usd": 90721526.26,
+   "share": 0.07009035511203339,
+   "swapShare": 0.0059962930405725685
+  },
+  {
+   "route": "USDT (Ethereum) to USDT (Tron)",
+   "status": "one",
+   "swaps": 15453,
+   "usd": 85500075.97000001,
+   "share": 0.06605632570233098,
+   "swapShare": 0.02267761046401564
+  },
+  {
+   "route": "USDT (Tron) to USDT (Ethereum)",
+   "status": "one",
+   "swaps": 5672,
+   "usd": 69110973.52,
+   "share": 0.05339430315879625,
+   "swapShare": 0.008323782213932356
+  },
+  {
+   "route": "USDC (Ethereum) to USDT (Tron)",
+   "status": "one",
+   "swaps": 8677,
+   "usd": 59136095.96,
+   "share": 0.04568783327009784,
+   "swapShare": 0.012733684462322118
+  },
+  {
+   "route": "NBTC (NEAR) to USDT (Tron)",
+   "status": "one",
+   "swaps": 12764,
+   "usd": 42658880.93999999,
+   "share": 0.032957736019536756,
+   "swapShare": 0.01873144502444157
+  },
+  {
+   "route": "USDT (Tron) to USDC (Ethereum)",
+   "status": "one",
+   "swaps": 2163,
+   "usd": 23348320.369999997,
+   "share": 0.01803863022886959,
+   "swapShare": 0.0031742491059124976
   },
   {
    "route": "USDT (NEAR) to USDT (Ethereum)",
    "status": "one",
-   "swaps": 1534,
-   "usd": 18029113.52,
-   "share": 0.015074234554172727,
-   "swapShare": 0.002311619580352138
+   "swaps": 1704,
+   "usd": 22986728.2,
+   "share": 0.01775926848700034,
+   "swapShare": 0.002500656715892231
   },
   {
    "route": "USDT (Tron) to ETH (Ethereum)",
    "status": "one",
-   "swaps": 1739,
-   "usd": 15358779.459999999,
-   "share": 0.012841554510654073,
-   "swapShare": 0.0026205387550406567
+   "swaps": 1911,
+   "usd": 17446643.939999998,
+   "share": 0.013479066321737662,
+   "swapShare": 0.002804433676097449
   },
   {
    "route": "ZEC (Zcash) to USDT (Tron)",
    "status": "one",
-   "swaps": 2123,
-   "usd": 13563353.150000004,
-   "share": 0.011340389337355372,
-   "swapShare": 0.0031991971115303704
+   "swaps": 2164,
+   "usd": 15762200.170000004,
+   "share": 0.012177685416094687,
+   "swapShare": 0.0031757166274593825
   },
   {
    "route": "NBTC (NEAR) to USDT (Solana)",
    "status": "one",
-   "swaps": 981,
-   "usd": 12959638.320000002,
-   "share": 0.010835620262538845,
-   "swapShare": 0.0014782912700948155
+   "swaps": 1020,
+   "usd": 14360922.3,
+   "share": 0.011095075063646964,
+   "swapShare": 0.0014968719778228144
   }
  ],
  "largestUnpriced": [
   {
    "route": "USDT (NEAR) to USDT (Tron)",
    "status": "none",
-   "swaps": 9692,
+   "swaps": 10107,
    "usd": 0,
    "share": 0,
-   "swapShare": 0.014605095810151838
+   "swapShare": 0.014832240274367829
   },
   {
    "route": "BNB (NEAR) to USDT (NEAR)",
    "status": "none",
-   "swaps": 3681,
+   "swaps": 4112,
    "usd": 0,
    "share": 0,
-   "swapShare": 0.0055469828391631155
+   "swapShare": 0.006034448600791581
   },
   {
    "route": "USDT (NEAR) to USDT (Solana)",
    "status": "none",
-   "swaps": 3355,
+   "swaps": 3582,
    "usd": 0,
    "share": 0,
-   "swapShare": 0.0050557260052682025
+   "swapShare": 0.0052566621809424716
   },
   {
    "route": "USDT (NEAR) to USDC (Solana)",
    "status": "none",
-   "swaps": 3305,
+   "swaps": 3516,
    "usd": 0,
    "share": 0,
-   "swapShare": 0.004980379865100271
+   "swapShare": 0.005159805758848055
   },
   {
    "route": "USDC (Solana) to USDT (NEAR)",
    "status": "none",
-   "swaps": 2636,
+   "swaps": 2796,
    "usd": 0,
    "share": 0,
-   "swapShare": 0.003972248509653348
+   "swapShare": 0.004103190245090774
   },
   {
    "route": "3tsdfyzi…4ouR (TON) to  (TON)",
    "status": "none",
-   "swaps": 2171,
+   "swaps": 2202,
    "usd": 0,
    "share": 0,
-   "swapShare": 0.003271529406091585
-  },
-  {
-   "route": "USDC (Solana) to USDT (Tron)",
-   "status": "none",
-   "swaps": 2036,
-   "usd": 0,
-   "share": 0,
-   "swapShare": 0.0030680948276381697
+   "swapShare": 0.0032314824462410167
   },
   {
    "route": "POL (NEAR) to USDT (NEAR)",
    "status": "none",
-   "swaps": 1911,
+   "swaps": 2093,
    "usd": 0,
    "share": 0,
-   "swapShare": 0.002879729477218341
+   "swapShare": 0.00307152259763054
+  },
+  {
+   "route": "USDC (Solana) to USDT (Tron)",
+   "status": "none",
+   "swaps": 2032,
+   "usd": 0,
+   "share": 0,
+   "swapShare": 0.002982003783270548
   },
   {
    "route": "USDT (Solana) to USDT (NEAR)",
    "status": "none",
-   "swaps": 1838,
+   "swaps": 1943,
    "usd": 0,
    "share": 0,
-   "swapShare": 0.002769724112573161
+   "swapShare": 0.0028513943655977727
   },
   {
    "route": "USDT0 (NEAR) to USDT (NEAR)",
    "status": "none",
-   "swaps": 1534,
+   "swaps": 1649,
    "usd": 0,
    "share": 0,
-   "swapShare": 0.002311619580352138
+   "swapShare": 0.00241994303081355
   }
  ],
  "source": "intents.near route rows of the frozen chain days; prices and decimals stored in each day file; token names from ft_metadata (data/labels/tokens.json)",
