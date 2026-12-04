@@ -771,7 +771,7 @@
   "to": "2026-12-02",
   "source": "DefiLlama revenue ÷ volume, all Intents (data/published/model_inputs.json)",
   "buyback": {
-   "share": 0.9731224322463268,
+   "share": 1,
    "burned": false,
    "since": "2026-02-23"
   }
