@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05T14:23:29.595Z",
+ "asOf": "2026-12-05T15:23:37.036Z",
  "lastFinishedDay": "2026-12-04",
  "window": {
   "from": "2026-11-05",
@@ -7,24 +7,24 @@
   "days": 30
  },
  "supply": {
-  "now": 1313544174.40091,
-  "then": 1310935332.980081,
-  "blockNow": 227673158,
-  "blockThen": 223266758,
-  "daysBetween": 29.408,
+  "now": 1313569787.507976,
+  "then": 1310960993.950121,
+  "blockNow": 227679591,
+  "blockThen": 223273191,
+  "daysBetween": 29.407,
   "netGrowthPctYear": 2.47,
   "source": "FastNEAR archival RPC, block header total_supply"
  },
  "issuance": {
   "nominalPctYear": 2.5,
-  "gasBurnNearPerYear": 459234,
+  "gasBurnNearPerYear": 459155,
   "note": "Gas burn = nominal issuance minus measured supply growth. It rests on the 2.5% nominal rate, which comes from secondary sources."
  },
- "priceUsd": 2.72,
+ "priceUsd": 2.64,
  "volume30dUsd": 4704274492,
- "revenue30dUsd": 1839580,
- "feeBpsOfVolume": 19.17,
- "revenueRate": 0.000391044358301871,
+ "revenue30dUsd": 1845410,
+ "feeBpsOfVolume": 20.85,
+ "revenueRate": 0.0003922836567335238,
  "revenueRateRange": {
   "min": 0.0001313702204502572,
   "max": 0.0005576700630810818,
@@ -33,7 +33,7 @@
   "to": "2026-12-04"
  },
  "buyback": {
-  "shareOfRevenue": 1.0031692016655975,
+  "shareOfRevenue": 1,
   "burned": false,
   "note": "DefiLlama: since 2026-02-23 revenue buys NEAR on the open market. The bought NEAR is not burned."
  },
