@@ -918,26 +918,41 @@
    "fillerOut": 157132599.44,
    "unpricedTransfers": 50984,
    "confidentialShare": 0.9990148297607919
+  },
+  {
+   "day": "2026-12-04",
+   "usd": 83423398.65,
+   "treasuryUsd": 82930941.16,
+   "publicUsd": 492457.49,
+   "treasuryShare": 0.9940968901055436,
+   "pairedFlows": 33300,
+   "read": true,
+   "otherIn": 95458619.19,
+   "fillerIn": 116372793.6,
+   "otherOut": 102027384.9,
+   "fillerOut": 104282770.5,
+   "unpricedTransfers": 48469,
+   "confidentialShare": 0.9948676189258162
   }
  ],
  "missingDays": [],
  "chainGaps": [],
  "last7": {
-  "from": "2026-11-27",
-  "to": "2026-12-03",
+  "from": "2026-11-28",
+  "to": "2026-12-04",
   "days": 7,
   "daysRead": 7,
-  "treasuryShare": 0.9993136006150816,
-  "pairedFlows": 159673,
-  "confidentialShare": 0.9993593386619138
+  "treasuryShare": 0.9981238076792449,
+  "pairedFlows": 171965,
+  "confidentialShare": 0.9982814273867763
  },
  "last30": {
-  "from": "2026-11-04",
-  "to": "2026-12-03",
+  "from": "2026-11-05",
+  "to": "2026-12-04",
   "days": 30,
   "daysRead": 30,
-  "treasuryShare": 0.941590123547783,
-  "pairedFlows": 620289,
-  "confidentialShare": 0.950830834096993
+  "treasuryShare": 0.9451779550006412,
+  "pairedFlows": 635950,
+  "confidentialShare": 0.9534679622019968
  }
 }

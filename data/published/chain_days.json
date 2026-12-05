@@ -3905,9 +3905,73 @@
     "readShare": 1,
     "digest": "2ff783559df6a9e0e8f5913a6ed2a9501ec41a5f5f4b68926ef29f6821c9e643"
    }
+  },
+  {
+   "day": "2026-12-04",
+   "swaps": 33831,
+   "tokenDiffSwaps": 520,
+   "transferSwaps": 33311,
+   "usd": 83423398.65,
+   "tokenDiffUsd": 489293.53,
+   "tokenDiffShareOfSwaps": 0.015370518163814254,
+   "tokenDiffShareOfUsd": 0.005865183364835257,
+   "unpricedSwaps": 5315,
+   "byBucket": {
+    "0-1k": {
+     "swaps": 22815,
+     "usd": 3407241.84
+    },
+    "1k-10k": {
+     "swaps": 4272,
+     "usd": 15026200.75
+    },
+    "10k-100k": {
+     "swaps": 1310,
+     "usd": 40050280.8
+    },
+    "100k+": {
+     "swaps": 119,
+     "usd": 24939675.26
+    },
+    "unpriced": {
+     "swaps": 5315,
+     "usd": 0
+    }
+   },
+   "namedShareOfTokenDiffUsd": 0.9982371113715728,
+   "topReferrals": [
+    {
+     "referral": "1click-swapkit",
+     "usd": 256167.64
+    },
+    {
+     "referral": "1click-rango",
+     "usd": 228148.29
+    },
+    {
+     "referral": "1click-aurora-widget-cmpzffi5j00c60bjo87zaqlvh",
+     "usd": 4107.78
+    },
+    {
+     "referral": "1click-unknown",
+     "usd": 862.57
+    },
+    {
+     "referral": "1click-intents.tg",
+     "usd": 4.97
+    }
+   ],
+   "solvers": 20,
+   "fillers": 24,
+   "census": {
+    "listed": 133335,
+    "read": 133335,
+    "readShare": 1,
+    "digest": "e4ce59eee17ef084cbeb934a70145dea2b378181d60035561c86cac614e0b6ef"
+   }
   }
  ],
  "firstDay": "2026-10-04",
- "lastDay": "2026-12-03",
+ "lastDay": "2026-12-04",
  "gaps": []
 }
