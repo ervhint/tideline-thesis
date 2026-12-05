@@ -1,17 +1,9 @@
 {
  "source": "BigQuery public dataset crypto_near_mainnet_us, stored in data/bigquery",
  "query": "queries/daily_transactions.sql, queries/daily_contract_usage.sql, analysis/activity.mjs",
- "from": "2026-09-05",
- "to": "2026-11-27",
+ "from": "2026-09-12",
+ "to": "2026-12-04",
  "weeks": [
-  {
-   "from": "2026-09-05",
-   "to": "2026-09-11",
-   "transactions": 494541,
-   "signersPerDay": 138,
-   "receipts": 2125763,
-   "nearBurnt": 576
-  },
   {
    "from": "2026-09-12",
    "to": "2026-09-18",
@@ -99,6 +91,14 @@
    "signersPerDay": 88,
    "receipts": 3531941,
    "nearBurnt": 776
+  },
+  {
+   "from": "2026-11-28",
+   "to": "2026-12-04",
+   "transactions": 1031233,
+   "signersPerDay": 97,
+   "receipts": 3685274,
+   "nearBurnt": 821
   }
  ]
 }
