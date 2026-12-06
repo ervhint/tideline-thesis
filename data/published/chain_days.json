@@ -3969,9 +3969,73 @@
     "readShare": 1,
     "digest": "e4ce59eee17ef084cbeb934a70145dea2b378181d60035561c86cac614e0b6ef"
    }
+  },
+  {
+   "day": "2026-12-05",
+   "swaps": 43621,
+   "tokenDiffSwaps": 782,
+   "transferSwaps": 42839,
+   "usd": 131466395.19,
+   "tokenDiffUsd": 459451.63,
+   "tokenDiffShareOfSwaps": 0.01792714518236629,
+   "tokenDiffShareOfUsd": 0.0034948218465713915,
+   "unpricedSwaps": 4224,
+   "byBucket": {
+    "0-1k": {
+     "swaps": 30520,
+     "usd": 5244002.1
+    },
+    "1k-10k": {
+     "swaps": 6674,
+     "usd": 23561296.29
+    },
+    "10k-100k": {
+     "swaps": 2044,
+     "usd": 62259613.83
+    },
+    "100k+": {
+     "swaps": 159,
+     "usd": 40401482.97
+    },
+    "unpriced": {
+     "swaps": 4224,
+     "usd": 0
+    }
+   },
+   "namedShareOfTokenDiffUsd": 0.9869941695494692,
+   "topReferrals": [
+    {
+     "referral": "1click-swapkit",
+     "usd": 328885.15
+    },
+    {
+     "referral": "1click-rango",
+     "usd": 59231.92
+    },
+    {
+     "referral": "1click-lifi",
+     "usd": 50270.38
+    },
+    {
+     "referral": "1click-aurora-widget-cmpzffi5j00c60bjo87zaqlvh",
+     "usd": 15082.67
+    },
+    {
+     "referral": "1click-unknown",
+     "usd": 5975.55
+    }
+   ],
+   "solvers": 19,
+   "fillers": 24,
+   "census": {
+    "listed": 172959,
+    "read": 172959,
+    "readShare": 1,
+    "digest": "59d28ebd68ead8e3c32f73345c065972536472336ce54ead6c186ae59176c1fc"
+   }
   }
  ],
  "firstDay": "2026-10-04",
- "lastDay": "2026-12-04",
+ "lastDay": "2026-12-05",
  "gaps": []
 }

@@ -1,7 +1,7 @@
 {
  "prereg": "PREREG.md sections 5, 7 and 8, amendment A2",
- "from": "2026-11-28",
- "to": "2026-12-04",
+ "from": "2026-11-29",
+ "to": "2026-12-05",
  "days": 7,
  "gapsInWindow": 0,
  "priceBand": [
@@ -18,29 +18,29 @@
  },
  "trace": {
   "days": [
-   "2026-11-28",
    "2026-11-29",
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "bySize": {
    "0-1k": {
     "all": {
      "groups": 38,
-     "swaps": 256,
-     "grossUsd": 33828.93,
-     "outUsd": 32983.04,
-     "allInBps": 250.04979527780063,
-     "appFeeBps": 9.761391816127986,
-     "protocolBps": 0.009836143214877115,
-     "spreadBps": 240.27856731845776,
-     "partsGapBps": 0,
+     "swaps": 301,
+     "grossUsd": 41962.62,
+     "outUsd": 40992.46,
+     "allInBps": 231.19626383344013,
+     "appFeeBps": 10.232940328376769,
+     "protocolBps": 0.009848434154372795,
+     "spreadBps": 220.95347507090898,
+     "partsGapBps": 0.01,
      "left": {
       "notBothPriced": {
-       "swaps": 1601
+       "swaps": 2052
       },
       "feeUnreadable": {
        "groups": 5,
@@ -55,18 +55,18 @@
      }
     },
     "tokenDiff": {
-     "groups": 31,
-     "swaps": 217,
-     "grossUsd": 33274.62,
-     "outUsd": 32427.24,
-     "allInBps": 254.66307392581712,
-     "appFeeBps": 9.924003344485605,
+     "groups": 30,
+     "swaps": 252,
+     "grossUsd": 41326.61,
+     "outUsd": 40354.94,
+     "allInBps": 235.11971981914252,
+     "appFeeBps": 10.390423663271637,
      "protocolBps": 0.01,
-     "spreadBps": 244.7290705813315,
+     "spreadBps": 224.7192961558709,
      "partsGapBps": 0,
      "left": {
       "notBothPriced": {
-       "swaps": 1569
+       "swaps": 2016
       },
       "feeUnreadable": {
        "groups": 5,
@@ -81,18 +81,18 @@
      }
     },
     "transfer": {
-     "groups": 7,
-     "swaps": 39,
-     "grossUsd": 554.31,
-     "outUsd": 555.8,
-     "allInBps": -26.880265555373263,
+     "groups": 8,
+     "swaps": 49,
+     "grossUsd": 636.01,
+     "outUsd": 637.52,
+     "allInBps": -23.741765066585067,
      "appFeeBps": 0,
      "protocolBps": 0,
-     "spreadBps": -26.880265555373263,
+     "spreadBps": -23.741765066585067,
      "partsGapBps": 0,
      "left": {
       "notBothPriced": {
-       "swaps": 32
+       "swaps": 36
       },
       "feeUnreadable": {
        "groups": 0,
@@ -108,13 +108,13 @@
     },
     "confidential": {
      "groups": 7,
-     "swaps": 50906,
-     "inUsd": 6825104.27,
-     "outUsd": 6773231.24,
-     "allInBps": 76.00327840852069,
+     "swaps": 58709,
+     "inUsd": 8672348.85,
+     "outUsd": 8605781.78,
+     "allInBps": 76.75783245273892,
      "left": {
       "notBothPriced": {
-       "swaps": 72292
+       "swaps": 80969
       },
       "feeUnreadable": {
        "groups": 0,
@@ -131,18 +131,18 @@
    },
    "1k-10k": {
     "all": {
-     "groups": 6,
-     "swaps": 15,
-     "grossUsd": 25880.71,
-     "outUsd": 24775.02,
-     "allInBps": 427.2264019943832,
-     "appFeeBps": 8.200068864110722,
-     "protocolBps": 0.008994857651683839,
-     "spreadBps": 419.0173382726208,
-     "partsGapBps": 0,
+     "groups": 9,
+     "swaps": 21,
+     "grossUsd": 42949.76,
+     "outUsd": 41428.95,
+     "allInBps": 354.09078359075176,
+     "appFeeBps": 23.31595472165944,
+     "protocolBps": 0.009394320268377967,
+     "spreadBps": 330.7654345488239,
+     "partsGapBps": -0.01,
      "left": {
       "notBothPriced": {
-       "swaps": 16
+       "swaps": 25
       },
       "feeUnreadable": {
        "groups": 0,
@@ -157,18 +157,18 @@
      }
     },
     "tokenDiff": {
-     "groups": 5,
-     "swaps": 14,
-     "grossUsd": 23279.33,
-     "outUsd": 22172.86,
-     "allInBps": 475.3024464530123,
-     "appFeeBps": 9.11639648079997,
+     "groups": 8,
+     "swaps": 20,
+     "grossUsd": 40348.38,
+     "outUsd": 38826.79,
+     "allInBps": 377.11338446812323,
+     "appFeeBps": 24.819203577873008,
      "protocolBps": 0.01,
-     "spreadBps": 466.17604997221235,
-     "partsGapBps": -0.01,
+     "spreadBps": 352.28418089025024,
+     "partsGapBps": 0,
      "left": {
       "notBothPriced": {
-       "swaps": 15
+       "swaps": 24
       },
       "feeUnreadable": {
        "groups": 0,
@@ -210,13 +210,13 @@
     },
     "confidential": {
      "groups": 7,
-     "swaps": 8139,
-     "inUsd": 28933647.49,
-     "outUsd": 28679415.06,
-     "allInBps": 87.86739732274107,
+     "swaps": 11343,
+     "inUsd": 40691036.39,
+     "outUsd": 40315152.08,
+     "allInBps": 92.37521167987998,
      "left": {
       "notBothPriced": {
-       "swaps": 10419
+       "swaps": 12485
       },
       "feeUnreadable": {
        "groups": 0,
@@ -233,18 +233,18 @@
    },
    "10k-100k": {
     "all": {
-     "groups": 0,
-     "swaps": 0,
-     "grossUsd": 0,
-     "outUsd": 0,
-     "allInBps": null,
-     "appFeeBps": null,
-     "protocolBps": null,
-     "spreadBps": null,
-     "partsGapBps": null,
+     "groups": 1,
+     "swaps": 1,
+     "grossUsd": 87784.06,
+     "outUsd": 87415.06,
+     "allInBps": 42.03498571655481,
+     "appFeeBps": 55.09999999999969,
+     "protocolBps": 0.01,
+     "spreadBps": -13.075014283444881,
+     "partsGapBps": 0,
      "left": {
       "notBothPriced": {
-       "swaps": 12
+       "swaps": 19
       },
       "feeUnreadable": {
        "groups": 0,
@@ -259,18 +259,18 @@
      }
     },
     "tokenDiff": {
-     "groups": 0,
-     "swaps": 0,
-     "grossUsd": 0,
-     "outUsd": 0,
-     "allInBps": null,
-     "appFeeBps": null,
-     "protocolBps": null,
-     "spreadBps": null,
-     "partsGapBps": null,
+     "groups": 1,
+     "swaps": 1,
+     "grossUsd": 87784.06,
+     "outUsd": 87415.06,
+     "allInBps": 42.03498571655481,
+     "appFeeBps": 55.09999999999969,
+     "protocolBps": 0.01,
+     "spreadBps": -13.075014283444881,
+     "partsGapBps": 0,
      "left": {
       "notBothPriced": {
-       "swaps": 12
+       "swaps": 19
       },
       "feeUnreadable": {
        "groups": 0,
@@ -312,13 +312,13 @@
     },
     "confidential": {
      "groups": 7,
-     "swaps": 2479,
-     "inUsd": 77520083.69,
-     "outUsd": 76782855.18,
-     "allInBps": 95.10161430528642,
+     "swaps": 3578,
+     "inUsd": 111260725.05,
+     "outUsd": 110198581.29,
+     "allInBps": 95.4643931650363,
      "left": {
       "notBothPriced": {
-       "swaps": 3108
+       "swaps": 3681
       },
       "feeUnreadable": {
        "groups": 0,
@@ -346,7 +346,7 @@
      "partsGapBps": null,
      "left": {
       "notBothPriced": {
-       "swaps": 1
+       "swaps": 2
       },
       "feeUnreadable": {
        "groups": 0,
@@ -372,7 +372,7 @@
      "partsGapBps": null,
      "left": {
       "notBothPriced": {
-       "swaps": 1
+       "swaps": 2
       },
       "feeUnreadable": {
        "groups": 0,
@@ -414,13 +414,13 @@
     },
     "confidential": {
      "groups": 7,
-     "swaps": 263,
-     "inUsd": 59461216.14,
-     "outUsd": 58783068.23,
-     "allInBps": 114.0487790231726,
+     "swaps": 338,
+     "inUsd": 82959435.86,
+     "outUsd": 82140314.34,
+     "allInBps": 98.73759524863719,
      "left": {
       "notBothPriced": {
-       "swaps": 368
+       "swaps": 422
       },
       "feeUnreadable": {
        "groups": 0,
@@ -438,18 +438,18 @@
   },
   "allSizes": {
    "all": {
-    "groups": 44,
-    "swaps": 271,
-    "grossUsd": 59709.64,
-    "outUsd": 57758.06,
-    "allInBps": 326.8457109839637,
-    "appFeeBps": 9.084647701683634,
-    "protocolBps": 0.009471494086568956,
-    "spreadBps": 317.7515917881935,
+    "groups": 48,
+    "swaps": 323,
+    "grossUsd": 172696.44,
+    "outUsd": 169836.47,
+    "allInBps": 165.60687127407118,
+    "appFeeBps": 36.29326310103776,
+    "protocolBps": 0.009812538696953569,
+    "spreadBps": 129.30379563433647,
     "partsGapBps": 0.01,
     "left": {
      "notBothPriced": {
-      "swaps": 1630
+      "swaps": 2098
      },
      "feeUnreadable": {
       "groups": 5,
@@ -464,18 +464,18 @@
     }
    },
    "tokenDiff": {
-    "groups": 36,
-    "swaps": 231,
-    "grossUsd": 56553.95,
-    "outUsd": 54600.1,
-    "allInBps": 345.4849689866815,
-    "appFeeBps": 9.591567728016756,
+    "groups": 39,
+    "swaps": 273,
+    "grossUsd": 169459.05,
+    "outUsd": 166596.79,
+    "allInBps": 168.90580410329872,
+    "appFeeBps": 36.986619081874785,
     "protocolBps": 0.01,
-    "spreadBps": 335.8834012586648,
+    "spreadBps": 131.90918502142395,
     "partsGapBps": 0,
     "left": {
      "notBothPriced": {
-      "swaps": 1597
+      "swaps": 2061
      },
      "feeUnreadable": {
       "groups": 5,
@@ -490,18 +490,18 @@
     }
    },
    "transfer": {
-    "groups": 8,
-    "swaps": 40,
-    "grossUsd": 3155.69,
-    "outUsd": 3157.96,
-    "allInBps": -7.193355494360922,
+    "groups": 9,
+    "swaps": 50,
+    "grossUsd": 3237.39,
+    "outUsd": 3239.68,
+    "allInBps": -7.073599411871797,
     "appFeeBps": 0,
     "protocolBps": 0,
-    "spreadBps": -7.193355494360922,
+    "spreadBps": -7.073599411871797,
     "partsGapBps": 0,
     "left": {
      "notBothPriced": {
-      "swaps": 33
+      "swaps": 37
      },
      "feeUnreadable": {
       "groups": 0,
@@ -517,13 +517,13 @@
    },
    "confidential": {
     "groups": 28,
-    "swaps": 61787,
-    "inUsd": 172740051.59,
-    "outUsd": 171018569.71,
-    "allInBps": 99.65736748104877,
+    "swaps": 73968,
+    "inUsd": 243583546.15,
+    "outUsd": 241259829.49,
+    "allInBps": 95.39711104168671,
     "left": {
      "notBothPriced": {
-      "swaps": 86187
+      "swaps": 97557
      },
      "feeUnreadable": {
       "groups": 0,
@@ -542,14 +542,6 @@
  "q3": {
   "bucket": "1k-10k",
   "perDay": [
-   {
-    "day": "2026-11-28",
-    "swaps": 0,
-    "spreadBps": null,
-    "allInBps": null,
-    "appFeeBps": null,
-    "usable": false
-   },
    {
     "day": "2026-11-29",
     "swaps": 0,
@@ -597,6 +589,14 @@
     "allInBps": -2.9984085370063016,
     "appFeeBps": 0,
     "usable": false
+   },
+   {
+    "day": "2026-12-05",
+    "swaps": 6,
+    "spreadBps": 196.95469199442627,
+    "allInBps": 243.1999020025943,
+    "appFeeBps": 46.23521000816805,
+    "usable": false
    }
   ],
   "usableDays": 0,
@@ -604,80 +604,80 @@
  },
  "solvers": {
   "days": [
-   "2026-11-28",
    "2026-11-29",
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "bySize": {
    "0-1k": {
-    "usd": 40822.36,
-    "solvers": 14,
-    "hhi": 6962.477365190549,
-    "top3": 0.9258536661444039,
+    "usd": 52178.57,
+    "solvers": 15,
+    "hhi": 6399.038441382408,
+    "top3": 0.9249484670303028,
     "top": [
      {
       "account": "bestswap.near",
-      "share": 0.8306381600671788
+      "share": 0.7925746144442058
      },
      {
       "account": "6247d9c671ca6a80cf2c75e26edb8cd75ebf00fcd3c56c39107d6ca20c9cfb29",
-      "share": 0.06926616524212058
+      "share": 0.09815894405180775
      },
      {
-      "account": "atlas.mp-solver.near",
-      "share": 0.02594934083510442
+      "account": "brlabs-solver.near",
+      "share": 0.034214908534289074
      }
     ],
-    "sampled": 1863
+    "sampled": 2359
    },
    "1k-10k": {
-    "usd": 99717.87,
+    "usd": 146103.6,
     "solvers": 6,
-    "hhi": 2262.5694661772964,
-    "top3": 0.765800803807783,
+    "hhi": 2346.381146261293,
+    "top3": 0.7869858785136026,
     "top": [
      {
       "account": "6247d9c671ca6a80cf2c75e26edb8cd75ebf00fcd3c56c39107d6ca20c9cfb29",
-      "share": 0.322406254766573
+      "share": 0.3106863212131665
      },
      {
       "account": "solver-priv-liq.near",
-      "share": 0.23078330894953936
+      "share": 0.2836816478170284
      },
      {
       "account": "bestswap.near",
-      "share": 0.21261124009167062
+      "share": 0.19261790948340765
      }
     ],
-    "sampled": 31
+    "sampled": 46
    },
    "10k-100k": {
-    "usd": 447157.64,
+    "usd": 743969.85,
     "solvers": 3,
-    "hhi": 4625.363676965222,
+    "hhi": 4742.293711945201,
     "top3": 0.9999999999999999,
     "top": [
      {
       "account": "6247d9c671ca6a80cf2c75e26edb8cd75ebf00fcd3c56c39107d6ca20c9cfb29",
-      "share": 0.5237074558314602
+      "share": 0.4893624385450566
      },
      {
       "account": "solver-priv-liq.near",
-      "share": 0.43158822020797855
+      "share": 0.4837683543224231
      },
      {
       "account": "brlabs-solver.near",
-      "share": 0.044704323960561204
+      "share": 0.02686920713252022
      }
     ],
-    "sampled": 12
+    "sampled": 20
    },
    "100k+": {
-    "usd": 127798.76,
+    "usd": 227815.15,
     "solvers": 2,
     "hhi": 5000,
     "top3": 1,
@@ -691,55 +691,51 @@
       "share": 0.5
      }
     ],
-    "sampled": 1
+    "sampled": 2
    }
   },
   "allSizes": {
-   "usd": 715496.63,
-   "solvers": 14,
-   "hhi": 3784.957051870727,
-   "top3": 0.9346290678312952,
+   "usd": 1170067.17,
+   "solvers": 15,
+   "hhi": 4031.6750524793365,
+   "top3": 0.9520057866991232,
    "top": [
     {
      "account": "6247d9c671ca6a80cf2c75e26edb8cd75ebf00fcd3c56c39107d6ca20c9cfb29",
-     "share": 0.46548988404506286
+     "share": 0.45167719587699673
     },
     {
      "account": "solver-priv-liq.near",
-     "share": 0.39211610961745536
+     "share": 0.4409323597493411
     },
     {
      "account": "bestswap.near",
-     "share": 0.07702307416877699
+     "share": 0.05939623107278534
     }
    ]
   },
   "tokenDiffOnly": {
-   "usd": 702787.68,
-   "solvers": 12,
-   "hhi": 3919.852207751991,
-   "top3": 0.9515305509244741,
+   "usd": 1157212.53,
+   "solvers": 13,
+   "hhi": 4120.253319708556,
+   "top3": 0.962580932878999,
    "top": [
     {
      "account": "6247d9c671ca6a80cf2c75e26edb8cd75ebf00fcd3c56c39107d6ca20c9cfb29",
-     "share": 0.47390762930467595
+     "share": 0.45669455232508865
     },
     {
      "account": "solver-priv-liq.near",
-     "share": 0.3992069909364374
+     "share": 0.4458303595566265
     },
     {
      "account": "bestswap.near",
-     "share": 0.07841593068336085
+     "share": 0.060056020997283875
     }
    ]
   },
   "stability": {
    "perDayTop3": [
-    {
-     "day": "2026-11-28",
-     "top3": 0.9751358391123807
-    },
     {
      "day": "2026-11-29",
      "top3": 0.9954409651671383
@@ -763,20 +759,24 @@
     {
      "day": "2026-12-04",
      "top3": 0.9849601130038657
+    },
+    {
+     "day": "2026-12-05",
+     "top3": 0.9713634390499347
     }
    ],
    "leaveOneDayOut": {
-    "min": 0.8348352819748737,
-    "max": 0.9616045049491158
+    "min": 0.9317867354944909,
+    "max": 0.968693539111469
    }
   }
  },
  "treasury": {
   "account": "51e8f94d77b5e90dc9852ca6113771e11e8382ce69473a75e313e41665de7cbe",
   "days": 7,
-  "usd": 380640200.27,
-  "allUsd": 381355696.9,
-  "share": 0.998123807679245
+  "usd": 489931022.16,
+  "allUsd": 491101089.33,
+  "share": 0.9976174616684392
  },
  "nearRevenue": {
   "bps": 3.922836567335238,
