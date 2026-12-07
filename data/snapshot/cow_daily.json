@@ -1,5 +1,5 @@
 {
- "pulledAt": "2026-12-07T00:23:39.787Z",
+ "pulledAt": "2026-12-07T01:23:28.094Z",
  "source": "DefiLlama aggregators/cowswap dailyVolume",
  "days": [
   {
@@ -4352,7 +4352,7 @@
   },
   {
    "day": "2026-12-06",
-   "volume": 196931397
+   "volume": 197735187
   }
  ]
 }
