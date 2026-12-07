@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07T13:23:34.417Z",
+ "asOf": "2026-12-07T14:23:18.743Z",
  "prereg": "PREREG.md",
  "snapshotLastDay": "2026-12-06",
  "readings": [
@@ -16,8 +16,8 @@
    "id": "Q2",
    "name": "NEAR's Share of Fees",
    "side": "Neutral",
-   "capture": 0.19463942525872507,
-   "detail": "19% last 30 days",
+   "capture": 0.18409137495660066,
+   "detail": "18% last 30 days",
    "plain": "The part of Intents fees that DefiLlama books as revenue. Bullish above 30%; Bearish only if it was under 20% on each of the last 14 days.",
    "source": "DefiLlama, all Intents",
    "query": "analysis/readings.mjs q2 → data/snapshot/defillama_daily.json"
@@ -413,23 +413,23 @@
  },
  "vstar": {
   "todayUsd": 5115167136,
-  "priceUsd": 2.77,
+  "priceUsd": 2.76,
   "at16": {
-   "low": 8508867891.781291,
-   "mid": 11479153880.788824,
-   "high": 36120369423.86796
+   "low": 8478301870.7997265,
+   "mid": 11532915604.1553,
+   "high": 35990615855.74191
   },
   "at25": {
-   "low": 13402903133.679253,
-   "mid": 18081604918.25456,
-   "high": 56895678567.11246
+   "low": 13354668961.807835,
+   "mid": 18166169641.63769,
+   "high": 56690923230.79648
   },
-  "multiple16": 2.244140528664208,
-  "multiple25": 3.5349001190983875
+  "multiple16": 2.254650786088273,
+  "multiple25": 3.5514322716429203
  },
  "notes": {
   "llamaLastDay": "2026-12-06",
-  "llamaLastDayCapture": 1.4859595744268521
+  "llamaLastDayCapture": 0.12875178553890104
  },
  "labelCheck": {
   "rule": "Labels with confidence 'secondary' dropped; the readings use referral names, so sides and shares stay the same",
@@ -448,7 +448,7 @@
    "One reading points Bullish: revenue has risen over each of the last three months. The DefiLlama figures come from a dataset nobody can re-run for free. Pricing Power is not settled: the data cannot yet say whether raising a fee helps or hurts revenue.",
    "Not measured because flow went private: Solver Competition and Largest Integrator. The Confidential Intents treasury, a bridge to a private chain, carried 100% of the USD counted over the last 7 frozen days and 95% over the last 30. Side figures that set no reading: other accounts' funds going into it were 100% of the flow we can see (7 of 7 days read), top 3 solvers hold 95% of public swaps and SwapKit 78% of visible app fees.",
    "Fewer public swaps is not less demand: swaps that move to the private chain leave the public record either way. Hidden: fees on confidential swaps, which solver filled them, and any flow that stays shielded.",
-   "With all revenue spent on buybacks, monthly volume must reach about 2.2x today's level to cover the 1.6% issuance plan (passed its vote, not in force yet), or 3.5x if issuance stays at 2.5%."
+   "With all revenue spent on buybacks, monthly volume must reach about 2.3x today's level to cover the 1.6% issuance plan (passed its vote, not in force yet), or 3.6x if issuance stays at 2.5%."
   ]
  }
 }
