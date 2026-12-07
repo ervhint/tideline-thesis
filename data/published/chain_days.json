@@ -4033,9 +4033,73 @@
     "readShare": 1,
     "digest": "59d28ebd68ead8e3c32f73345c065972536472336ce54ead6c186ae59176c1fc"
    }
+  },
+  {
+   "day": "2026-12-06",
+   "swaps": 22540,
+   "tokenDiffSwaps": 373,
+   "transferSwaps": 22167,
+   "usd": 52934008.36,
+   "tokenDiffUsd": 2910.36,
+   "tokenDiffShareOfSwaps": 0.016548358473824312,
+   "tokenDiffShareOfUsd": 0.00005498091095249907,
+   "unpricedSwaps": 3111,
+   "byBucket": {
+    "0-1k": {
+     "swaps": 16019,
+     "usd": 2282599.82
+    },
+    "1k-10k": {
+     "swaps": 2544,
+     "usd": 8874898.99
+    },
+    "10k-100k": {
+     "swaps": 785,
+     "usd": 24596761.28
+    },
+    "100k+": {
+     "swaps": 81,
+     "usd": 17179748.27
+    },
+    "unpriced": {
+     "swaps": 3111,
+     "usd": 0
+    }
+   },
+   "namedShareOfTokenDiffUsd": 0.999993127997911,
+   "topReferrals": [
+    {
+     "referral": "1click-1cs",
+     "usd": 2082.7
+    },
+    {
+     "referral": "1click-aurora-widget-cmpzffi5j00c60bjo87zaqlvh",
+     "usd": 809.08
+    },
+    {
+     "referral": "1click-swapkit",
+     "usd": 16.41
+    },
+    {
+     "referral": "solver-multichain-assets-rebalancing",
+     "usd": 1.56
+    },
+    {
+     "referral": "solver-multichain-assets-binance-escrow-rebalancing",
+     "usd": 0.34
+    }
+   ],
+   "solvers": 11,
+   "fillers": 24,
+   "census": {
+    "listed": 95836,
+    "read": 95836,
+    "readShare": 1,
+    "digest": "a8db86cf5f7cdb6aa73ad22b3d25ac072a3f65b714e46a0335cfa9a235e28327"
+   }
   }
  ],
  "firstDay": "2026-10-04",
- "lastDay": "2026-12-05",
+ "lastDay": "2026-12-06",
  "gaps": []
 }
