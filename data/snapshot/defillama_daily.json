@@ -1,5 +1,5 @@
 {
- "pulledAt": "2026-12-08T03:23:20.037Z",
+ "pulledAt": "2026-12-08T04:23:17.788Z",
  "source": "DefiLlama fees/near-intents (dailyFees, dailyRevenue) and dexs/near-intents (dailyVolume), all Intents",
  "days": [
   {
@@ -3462,7 +3462,7 @@
    "day": "2026-12-07",
    "fees": 25110,
    "revenue": 65340,
-   "volume": null
+   "volume": 219096595
   }
  ]
 }
