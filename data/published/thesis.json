@@ -1,7 +1,7 @@
 {
  "asOf": "2026-12-08T03:23:28.345Z",
  "prereg": "PREREG.md",
- "snapshotLastDay": "2026-12-06",
+ "snapshotLastDay": "2026-12-07",
  "readings": [
   {
    "id": "Q1",
@@ -28,13 +28,13 @@
    "side": "Not Measured",
    "detail": "Flow went private: treasury 100% of USD",
    "privateFlow": true,
-   "treasuryShare": 0.9977337214197879,
+   "treasuryShare": 0.9978646482650385,
    "sideFigures": {
     "spreadBps": null,
-    "top3": 0.9519159941320763
+    "top3": 0.9534300949227358
    },
    "plain": "Two numbers: what solvers keep on $1k to $10k public swaps, and how much of the public volume the top 3 solvers fill. Bullish under 5 bps and 60%; Bearish over 10 bps or 80%. Not Measured when the Confidential Intents treasury carries over 50% of the last 7 days.",
-   "source": "intents.near chain days 2026-11-30 to 2026-12-06, DefiLlama hourly prices",
+   "source": "intents.near chain days 2026-12-01 to 2026-12-07, DefiLlama hourly prices",
    "query": "analysis/realised_cost.mjs q3Spread, solverConcentrationChain → data/published/fee_trace.json"
   },
   {
@@ -43,13 +43,13 @@
    "side": "Not Measured",
    "detail": "Flow went private: treasury 95% of USD",
    "privateFlow": true,
-   "treasuryShare": 0.9501616798467287,
+   "treasuryShare": 0.9512654408187622,
    "sideFigures": {
-    "share": 0.7814194021333283,
+    "share": 0.781501627357808,
     "name": "SwapKit"
    },
    "plain": "The largest frontend's share of the app fees paid on token_diff swaps over the last 30 frozen days. Bullish under 50%; Bearish over 80%. Not Measured when the Confidential Intents treasury carries over 50% of those days.",
-   "source": "intents.near token_diff swaps, chain days 2026-11-07 to 2026-12-06",
+   "source": "intents.near token_diff swaps, chain days 2026-11-08 to 2026-12-07",
    "query": "analysis/integrator.mjs integratorShares → data/chain/*.jsonl"
   },
   {
@@ -75,63 +75,63 @@
   "line": 0.5,
   "q3": {
    "days": 7,
-   "share": 0.9977337214197879
+   "share": 0.9978646482650385
   },
   "q4": {
    "days": 30,
-   "share": 0.9501616798467287
+   "share": 0.9512654408187622
   },
   "confidential": {
    "last7": {
-    "from": "2026-11-30",
-    "to": "2026-12-06",
+    "from": "2026-12-01",
+    "to": "2026-12-07",
     "days": 7,
     "daysRead": 7,
-    "treasuryShare": 0.9977337214197877,
-    "pairedFlows": 201571,
-    "confidentialShare": 0.9979769996423989
+    "treasuryShare": 0.9978646482650385,
+    "pairedFlows": 205894,
+    "confidentialShare": 0.9980515038372701
    },
    "last30": {
-    "from": "2026-11-07",
-    "to": "2026-12-06",
+    "from": "2026-11-08",
+    "to": "2026-12-07",
     "days": 30,
     "daysRead": 30,
-    "treasuryShare": 0.9501616798467329,
-    "pairedFlows": 665287,
-    "confidentialShare": 0.9571562832090078
+    "treasuryShare": 0.9512654408187659,
+    "pairedFlows": 675087,
+    "confidentialShare": 0.9576053845793319
    }
   }
  },
  "concentration": {
-  "window": "30 chain days, 2026-11-07 to 2026-12-06",
+  "window": "30 chain days, 2026-11-08 to 2026-12-07",
   "days": 30,
   "gapsInWindow": 0,
   "source": "intents.near token_diff swaps, app fee paid per referral",
   "query": "analysis/integrator.mjs integratorShares → data/chain/*.jsonl",
-  "tokenDiffShareOfUsd": 0.04714738636964622,
+  "tokenDiffShareOfUsd": 0.04610200087622952,
   "feeUnreadable": {
-   "groups": 2400,
-   "swaps": 9314,
-   "usd": 15579929.940000014
+   "groups": 2390,
+   "swaps": 9304,
+   "usd": 15558383.500000015
   },
   "largest": {
    "referral": "1click-swapkit",
    "name": "SwapKit",
-   "share": 0.7814194021333283,
-   "shareOfNamed": 0.8191881013749854,
-   "feeUsd": 264785.4859344095,
-   "totalFeeUsd": 338851.94712535554
+   "share": 0.781501627357808,
+   "shareOfNamed": 0.8191513342344726,
+   "feeUsd": 264726.4571318569,
+   "totalFeeUsd": 338740.76248167903
   },
   "bySize": {
    "0-1k": {
     "referral": "1click-swapkit",
     "name": "SwapKit",
-    "share": 0.7902859964259411
+    "share": 0.7925039103444327
    },
    "1k-10k": {
     "referral": "1click-swapkit",
     "name": "SwapKit",
-    "share": 0.8549918303117273
+    "share": 0.8549306924030338
    },
    "10k-100k": {
     "referral": "1click-swapkit",
@@ -146,20 +146,16 @@
   },
   "solvers": {
    "days": [
-    "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ],
    "stability": {
     "perDayTop3": [
-     {
-      "day": "2026-11-30",
-      "top3": 0.9578531950801394
-     },
      {
       "day": "2026-12-01",
       "top3": 0.9779229855196324
@@ -183,23 +179,27 @@
      {
       "day": "2026-12-06",
       "top3": 0.998946422280535
+     },
+     {
+      "day": "2026-12-07",
+      "top3": 0.9809520044413724
      }
     ],
     "leaveOneDayOut": {
-     "min": 0.931628021144623,
-     "max": 0.9686030375544371
+     "min": 0.9336979959809049,
+     "max": 0.9704388244536784
     }
    },
    "bySize": {
     "0-1k": {
-     "top3": 0.9203692490837211,
-     "hhi": 6176.924589330693,
-     "sampled": 2498
+     "top3": 0.9348376664367909,
+     "hhi": 5877.791922719371,
+     "sampled": 2613
     },
     "1k-10k": {
-     "top3": 0.7895309356515267,
-     "hhi": 2365.428812447103,
-     "sampled": 47
+     "top3": 0.7892779745035394,
+     "hhi": 2620.947440385291,
+     "sampled": 40
     },
     "10k-100k": {
      "top3": 0.9999999999999999,
@@ -213,83 +213,83 @@
     }
    },
    "allSizes": {
-    "usd": 1169944.78,
+    "usd": 1151242.63,
     "solvers": 15,
-    "hhi": 4046.1556680667823,
-    "top3": 0.9519159941320763,
+    "hhi": 4180.9025118097925,
+    "top3": 0.9534300949227358,
     "top": [
      {
       "account": "6247d9c671ca6a80cf2c75e26edb8cd75ebf00fcd3c56c39107d6ca20c9cfb29",
-      "share": 0.45349191893768964
+      "share": 0.46319435142297777
      },
      {
       "account": "solver-priv-liq.near",
-      "share": 0.440969226769831
+      "share": 0.44777249663406476
      },
      {
       "account": "bestswap.near",
-      "share": 0.05745484842455557
+      "share": 0.04246324686569329
      }
     ]
    },
    "tokenDiffOnly": {
-    "top3": 0.9625968392559315
+    "top3": 0.9644009812939156
    }
   }
  },
  "solvers": {
   "recent": {
    "days": [
-    "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ],
    "bySize": {
     "0-1k": {
-     "usd": 50289.45,
+     "usd": 44777.76,
      "solvers": 15,
-     "hhi": 6176.924589330693,
-     "top3": 0.9203692490837211,
+     "hhi": 5877.791922719371,
+     "top3": 0.9348376664367909,
      "top": [
       {
        "account": "bestswap.near",
-       "share": 0.777038325135789
+       "share": 0.7512667002547695
       },
       {
        "account": "6247d9c671ca6a80cf2c75e26edb8cd75ebf00fcd3c56c39107d6ca20c9cfb29",
-       "share": 0.10783391612621206
+       "share": 0.1446619556970544
       },
       {
        "account": "brlabs-solver.near",
-       "share": 0.03549700782172006
+       "share": 0.038909010484966935
       }
      ],
-     "sampled": 2498
+     "sampled": 2613
     },
     "1k-10k": {
-     "usd": 147870.33,
-     "solvers": 6,
-     "hhi": 2365.428812447103,
-     "top3": 0.7895309356515267,
+     "usd": 134679.87,
+     "solvers": 5,
+     "hhi": 2620.947440385291,
+     "top3": 0.7892779745035394,
      "top": [
       {
        "account": "6247d9c671ca6a80cf2c75e26edb8cd75ebf00fcd3c56c39107d6ca20c9cfb29",
-       "share": 0.3189221258923275
+       "share": 0.36228851423750263
       },
       {
        "account": "solver-priv-liq.near",
-       "share": 0.28029226688004283
+       "share": 0.30665336252552067
       },
       {
-       "account": "bestswap.near",
-       "share": 0.19031654287915636
+       "account": "brlabs-solver.near",
+       "share": 0.1203360977405161
       }
      ],
-     "sampled": 47
+     "sampled": 40
     },
     "10k-100k": {
      "usd": 743969.85,
@@ -331,51 +331,47 @@
     }
    },
    "allSizes": {
-    "usd": 1169944.78,
+    "usd": 1151242.63,
     "solvers": 15,
-    "hhi": 4046.1556680667823,
-    "top3": 0.9519159941320763,
+    "hhi": 4180.9025118097925,
+    "top3": 0.9534300949227358,
     "top": [
      {
       "account": "6247d9c671ca6a80cf2c75e26edb8cd75ebf00fcd3c56c39107d6ca20c9cfb29",
-      "share": 0.45349191893768964
+      "share": 0.46319435142297777
      },
      {
       "account": "solver-priv-liq.near",
-      "share": 0.440969226769831
+      "share": 0.44777249663406476
      },
      {
       "account": "bestswap.near",
-      "share": 0.05745484842455557
+      "share": 0.04246324686569329
      }
     ]
    },
    "tokenDiffOnly": {
-    "usd": 1156963.23,
+    "usd": 1138146.26,
     "solvers": 13,
-    "hhi": 4135.978070181434,
-    "top3": 0.9625968392559315,
+    "hhi": 4276.144776647105,
+    "top3": 0.9644009812939156,
     "top": [
      {
       "account": "6247d9c671ca6a80cf2c75e26edb8cd75ebf00fcd3c56c39107d6ca20c9cfb29",
-      "share": 0.4585802638976981
+      "share": 0.46852421527382004
      },
      {
       "account": "solver-priv-liq.near",
-      "share": 0.4459170625500346
+      "share": 0.4529249049824816
      },
      {
       "account": "bestswap.near",
-      "share": 0.058099512808198764
+      "share": 0.04295186103761392
      }
     ]
    },
    "stability": {
     "perDayTop3": [
-     {
-      "day": "2026-11-30",
-      "top3": 0.9578531950801394
-     },
      {
       "day": "2026-12-01",
       "top3": 0.9779229855196324
@@ -399,16 +395,20 @@
      {
       "day": "2026-12-06",
       "top3": 0.998946422280535
+     },
+     {
+      "day": "2026-12-07",
+      "top3": 0.9809520044413724
      }
     ],
     "leaveOneDayOut": {
-     "min": 0.931628021144623,
-     "max": 0.9686030375544371
+     "min": 0.9336979959809049,
+     "max": 0.9704388244536784
     }
    }
   },
   "beforeSwitch": null,
-  "source": "intents.near chain days 2026-11-30 to 2026-12-06: USD per filler account on public swaps, the Confidential Intents treasury left out (PREREG A2)",
+  "source": "intents.near chain days 2026-12-01 to 2026-12-07: USD per filler account on public swaps, the Confidential Intents treasury left out (PREREG A2)",
   "query": "analysis/realised_cost.mjs solverConcentrationChain → data/published/fee_trace.json"
  },
  "vstar": {
