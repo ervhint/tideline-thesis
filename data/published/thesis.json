@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07T23:23:18.597Z",
+ "asOf": "2026-12-08T00:23:32.144Z",
  "prereg": "PREREG.md",
  "snapshotLastDay": "2026-12-06",
  "readings": [
@@ -413,19 +413,19 @@
  },
  "vstar": {
   "todayUsd": 5115167136,
-  "priceUsd": 2.92,
+  "priceUsd": 2.94,
   "at16": {
-   "low": 8968139655.748823,
-   "mid": 12199235100.633835,
-   "high": 38069990218.484146
+   "low": 9028897280.616611,
+   "mid": 12281882849.037613,
+   "high": 38327907944.25599
   },
   "at25": {
-   "low": 14127395528.470314,
-   "mid": 19217298796.297813,
-   "high": 59971167959.76274
+   "low": 14223490403.724566,
+   "mid": 19348015312.78752,
+   "high": 60379093248.775246
   },
-  "multiple16": 2.3849142708899813,
-  "multiple25": 3.75692490301021
+  "multiple16": 2.401071660513111,
+  "multiple25": 3.7824795941892604
  },
  "notes": {
   "llamaLastDay": "2026-12-06",
@@ -438,13 +438,13 @@
   "namesThatChange": []
  },
  "text": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "fixed": [
    "Tideline asks whether NEAR Intents fees could ever cover the new NEAR being issued. This is research, not financial advice.",
    "A Bullish reading means the evidence passed a line set in advance, not that the price will rise."
   ],
   "live": [
-   "As of 7 Dec, the verdict is on hold at Undecided (PREREG A2). The score is +2 of 7, but data lost to private flow may not move it. It returns when the treasury share falls back to 50% or less.",
+   "As of 8 Dec, the verdict is on hold at Undecided (PREREG A2). The score is +2 of 7, but data lost to private flow may not move it. It returns when the treasury share falls back to 50% or less.",
    "One reading points Bullish: revenue has risen over each of the last three months. The DefiLlama figures come from a dataset nobody can re-run for free. Pricing Power is not settled: the data cannot yet say whether raising a fee helps or hurts revenue.",
    "Not measured because flow went private: Solver Competition and Largest Integrator. The Confidential Intents treasury, a bridge to a private chain, carried 100% of the USD counted over the last 7 frozen days and 95% over the last 30. Side figures that set no reading: other accounts' funds going into it were 100% of the flow we can see (7 of 7 days read), top 3 solvers hold 95% of public swaps and SwapKit 78% of visible app fees.",
    "Fewer public swaps is not less demand: swaps that move to the private chain leave the public record either way. Hidden: fees on confidential swaps, which solver filled them, and any flow that stays shielded.",
