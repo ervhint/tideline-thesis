@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T05:23:24.739Z",
+ "asOf": "2026-12-10T06:23:33.624Z",
  "lastFinishedDay": "2026-12-09",
  "window": {
   "from": "2026-11-09",
@@ -7,20 +7,20 @@
   "days": 30
  },
  "supply": {
-  "now": 1313955468.856738,
-  "then": 1311344042.248432,
-  "blockNow": 228362801,
-  "blockThen": 223956401,
+  "now": 1313955443.374685,
+  "then": 1311344000.478426,
+  "blockNow": 228369061,
+  "blockThen": 223962661,
   "daysBetween": 29.437,
   "netGrowthPctYear": 2.469,
   "source": "FastNEAR archival RPC, block header total_supply"
  },
  "issuance": {
   "nominalPctYear": 2.5,
-  "gasBurnNearPerYear": 469252,
+  "gasBurnNearPerYear": 468320,
   "note": "Gas burn = nominal issuance minus measured supply growth. It rests on the 2.5% nominal rate, which comes from secondary sources."
  },
- "priceUsd": 2.79,
+ "priceUsd": 2.78,
  "volume30dUsd": 5275081085,
  "revenue30dUsd": 2142310,
  "feeBpsOfVolume": 22.44,
