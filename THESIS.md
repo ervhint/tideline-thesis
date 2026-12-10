@@ -1,6 +1,6 @@
 # Tideline: the thesis
 
-Research, not financial advice. This file is written by `pipeline/build_thesis_md.mjs` from the published files in `data/published/`, so its figures match the site; `npm run verify` fails if it is edited by hand. Frozen chain days and DefiLlama data run to 8 Dec 2026.
+Research, not financial advice. This file is written by `pipeline/build_thesis_md.mjs` from the published files in `data/published/`, so its figures match the site; `npm run verify` fails if it is edited by hand. Frozen chain days run to 9 Dec 2026 and DefiLlama data to 8 Dec 2026.
 
 ## The claim
 
@@ -10,7 +10,7 @@ NEAR uses its share of NEAR Intents fees to buy NEAR on the open market. The que
 
 The verdict is **Undecided**. The score is +2 of 7, which would not reach either line anyway. It is held at Undecided on purpose: Solver Competition and Largest Integrator can no longer be measured, and a rule written in advance (PREREG.md, amendment A2) says a loss of data may not move the verdict.
 
-**How much went private.** Over the last 7 frozen days, 2 Dec to 8 Dec 2026, the Confidential Intents Treasury carried 100% of the USD counted on chain, well over the 50% line in A2. Other accounts' funds going into it were 100% of the flow we can see. That share is a side measure and sets no reading. It shows where the public record went, not that demand fell.
+**How much went private.** Over the last 7 frozen days, 3 Dec to 9 Dec 2026, the Confidential Intents Treasury carried 100% of the USD counted on chain, well over the 50% line in A2. Other accounts' funds going into it were 100% of the flow we can see. That share is a side measure and sets no reading. It shows where the public record went, not that demand fell.
 
 ## The evidence for
 
@@ -27,9 +27,9 @@ The verdict is **Undecided**. The score is +2 of 7, which would not reach either
 
 ## What the fee changes showed
 
-Across 434 days of chain data, 1 Oct 2025 to 8 Dec 2026, 28 fee changes passed the rules and 21 were usable. Elasticity is −0.09, with a 95% interval of −1.62 to 1.44, and random dates with no fee change gave results this large or larger 87% of the time. The smallest effect this test could see is 2.01, so it is underpowered.
+Across 435 days of chain data, 1 Oct 2025 to 9 Dec 2026, 28 fee changes passed the rules and 21 were usable. Elasticity is −0.09, with a 95% interval of −1.62 to 1.44, and random dates with no fee change gave results this large or larger 87% of the time. The smallest effect this test could see is 2.01, so it is underpowered.
 
-At −1 a higher fee leaves revenue flat. The interval runs from below that to above it, so **Pricing Power reads Neutral: not settled**. It is not evidence that volume ignores fees. Every check gives an estimate near zero: dropping the largest frontend, changing the fee shift, leaving out the days of the move to the Treasury and using five outside venues as the control. 8 of 9 keep −1 inside their interval. CoW Swap on DefiLlama as the control gives −1.00 to 1.13, just above −1. It is a check on the reading, not the reading.
+At −1 a higher fee leaves revenue flat. The interval runs from below that to above it, so **Pricing Power reads Neutral: not settled**. It is not evidence that volume ignores fees. Every check gives an estimate near zero, and none settles it: dropping the largest frontend, changing the fee shift, leaving out the days of the move to the Treasury and using five outside venues as the control.
 
 Pass-through, how much of a fee change reaches users, is 0.33 with an interval of −0.52 to 1.17, on 16 fee changes. It is underpowered as well.
 

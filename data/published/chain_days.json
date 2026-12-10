@@ -4225,9 +4225,73 @@
     "readShare": 1,
     "digest": "89cfde4589a8817885c3cb158c6972c9eba94161fcc6b4858c97e9c6377a188b"
    }
+  },
+  {
+   "day": "2026-12-09",
+   "swaps": 28128,
+   "tokenDiffSwaps": 365,
+   "transferSwaps": 27763,
+   "usd": 39840117.03,
+   "tokenDiffUsd": 7040.66,
+   "tokenDiffShareOfSwaps": 0.012976393629124004,
+   "tokenDiffShareOfUsd": 0.00017672287445085356,
+   "unpricedSwaps": 4236,
+   "byBucket": {
+    "0-1k": {
+     "swaps": 20693,
+     "usd": 2523547.4
+    },
+    "1k-10k": {
+     "swaps": 2471,
+     "usd": 8027926.03
+    },
+    "10k-100k": {
+     "swaps": 699,
+     "usd": 23450280.07
+    },
+    "100k+": {
+     "swaps": 29,
+     "usd": 5838363.53
+    },
+    "unpriced": {
+     "swaps": 4236,
+     "usd": 0
+    }
+   },
+   "namedShareOfTokenDiffUsd": 0.9328983362355232,
+   "topReferrals": [
+    {
+     "referral": "1click-aurora-widget-cmpzffi5j00c60bjo87zaqlvh",
+     "usd": 6561.95
+    },
+    {
+     "referral": "1click-unknown",
+     "usd": 472.44
+    },
+    {
+     "referral": "1click-okx",
+     "usd": 2.98
+    },
+    {
+     "referral": "1click-aurora-cvie46flah",
+     "usd": 2.06
+    },
+    {
+     "referral": "solver-multichain-assets-rebalancing",
+     "usd": 0.65
+    }
+   ],
+   "solvers": 10,
+   "fillers": 24,
+   "census": {
+    "listed": 109103,
+    "read": 109103,
+    "readShare": 1,
+    "digest": "460b28c4279b956880f86c64585e1968a667b4bccef4cee4e1b83c83d7f761f3"
+   }
   }
  ],
  "firstDay": "2026-10-04",
- "lastDay": "2026-12-08",
+ "lastDay": "2026-12-09",
  "gaps": []
 }
