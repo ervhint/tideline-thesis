@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T03:23:18.862Z",
+ "asOf": "2026-12-11T04:23:23.764Z",
  "prereg": "PREREG.md",
  "snapshotLastDay": "2026-12-10",
  "readings": [
@@ -16,7 +16,7 @@
    "id": "Q2",
    "name": "NEAR's Share of Fees",
    "side": "Neutral",
-   "capture": 0.17800234777896876,
+   "capture": 0.18212347141369192,
    "detail": "18% last 30 days",
    "plain": "The part of Intents fees that DefiLlama books as revenue. Bullish above 30%; Bearish only if it was under 20% on each of the last 14 days.",
    "source": "DefiLlama, all Intents",
@@ -409,23 +409,23 @@
  },
  "vstar": {
   "todayUsd": 5280185802,
-  "priceUsd": 2.6,
+  "priceUsd": 2.63,
   "at16": {
-   "low": 7989189833.62781,
-   "mid": 11013949341.69154,
-   "high": 33914322311.5238
+   "low": 8080317218.879668,
+   "mid": 11139578150.833132,
+   "high": 34301160473.990463
   },
   "at25": {
-   "low": 12583959371.267126,
-   "mid": 17348328669.029037,
-   "high": 53419240618.85495
+   "low": 12728194868.567158,
+   "mid": 17547172668.685863,
+   "high": 54031524122.69741
   },
-  "multiple16": 2.0859018516961534,
-  "multiple25": 3.2855526906757584
+  "multiple16": 2.1096943495082585,
+  "multiple25": 3.323211213900738
  },
  "notes": {
-  "llamaLastDay": "2026-12-09",
-  "llamaLastDayCapture": 0.12066305411304282
+  "llamaLastDay": "2026-12-10",
+  "llamaLastDayCapture": 3.5096798446212643
  },
  "labelCheck": {
   "rule": "Labels with confidence 'secondary' dropped; the readings use referral names, so sides and shares stay the same",
