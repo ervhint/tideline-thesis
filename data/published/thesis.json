@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T05:23:18.098Z",
+ "asOf": "2026-12-11T06:23:24.551Z",
  "prereg": "PREREG.md",
  "snapshotLastDay": "2026-12-10",
  "readings": [
@@ -408,20 +408,20 @@
   "query": "analysis/realised_cost.mjs solverConcentrationChain → data/published/fee_trace.json"
  },
  "vstar": {
-  "todayUsd": 5280185802,
-  "priceUsd": 2.59,
+  "todayUsd": 5249387826,
+  "priceUsd": 2.58,
   "at16": {
-   "low": 7958270116.357926,
-   "mid": 10971323217.295734,
-   "high": 33783067293.291763
+   "low": 7928908220.815294,
+   "mid": 10876330034.587458,
+   "high": 33658425269.526268
   },
   "at25": {
-   "low": 12535457536.842663,
-   "mid": 17281463722.963837,
-   "high": 53213349047.916466
+   "low": 12488423015.86541,
+   "mid": 17130758302.323195,
+   "high": 53013686261.40006
   },
-  "multiple16": 2.0778290061573355,
-  "multiple25": 3.2728893207542162
+  "multiple16": 2.0719235071025706,
+  "multiple25": 3.2633821066668496
  },
  "notes": {
   "llamaLastDay": "2026-12-10",
