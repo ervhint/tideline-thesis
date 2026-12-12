@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12T01:23:19.937Z",
+ "asOf": "2026-12-12T02:23:23.332Z",
  "prereg": "PREREG.md",
  "snapshotLastDay": "2026-12-10",
  "readings": [
@@ -409,19 +409,19 @@
  },
  "vstar": {
   "todayUsd": 5249387826,
-  "priceUsd": 2.56,
+  "priceUsd": 2.55,
   "at16": {
-   "low": 7865697685.327395,
-   "mid": 10785594214.629244,
-   "high": 33390094873.245373
+   "low": 7838735032.565811,
+   "mid": 10748622512.528505,
+   "high": 33275637698.591557
   },
   "at25": {
-   "low": 12390134116.446796,
-   "mid": 16989587470.93859,
-   "high": 52596447281.73569
+   "low": 12345497806.934864,
+   "mid": 16928381314.677036,
+   "high": 52406964966.3684
   },
-  "multiple16": 2.0546384782638163,
-  "multiple25": 3.236489288672837
+  "multiple16": 2.0475954280403945,
+  "multiple25": 3.2248296136230334
  },
  "notes": {
   "llamaLastDay": "2026-12-10",
@@ -444,7 +444,7 @@
    "One reading points Bullish: revenue has risen over each of the last three months. The DefiLlama figures come from a dataset nobody can re-run for free. Pricing Power is not settled: the data cannot yet say whether raising a fee helps or hurts revenue.",
    "Not measured because flow went private: Solver Competition and Largest Integrator. The Confidential Intents treasury, a bridge to a private chain, carried 100% of the USD counted over the last 7 frozen days and 95% over the last 30. Side figures that set no reading: other accounts' funds going into it were 100% of the flow we can see (7 of 7 days read), top 3 solvers hold 97% of public swaps and SwapKit 78% of visible app fees.",
    "Fewer public swaps is not less demand: swaps that move to the private chain leave the public record either way. Hidden: fees on confidential swaps, which solver filled them, and any flow that stays shielded.",
-   "With all revenue spent on buybacks, monthly volume must reach about 2.1x today's level to cover the 1.6% issuance plan (passed its vote, not in force yet), or 3.2x if issuance stays at 2.5%."
+   "With all revenue spent on buybacks, monthly volume must reach about 2.0x today's level to cover the 1.6% issuance plan (passed its vote, not in force yet), or 3.2x if issuance stays at 2.5%."
   ]
  }
 }
