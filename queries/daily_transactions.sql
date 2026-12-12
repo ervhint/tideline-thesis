@@ -5,7 +5,7 @@ SELECT
   COUNT(*) AS transactions,
   COUNT(DISTINCT signer_account_id) AS active_accounts
 FROM `bigquery-public-data.crypto_near_mainnet_us.transactions`
-WHERE block_date BETWEEN '2026-09-06' AND '2026-12-04'
+WHERE block_date BETWEEN '2026-09-13' AND '2026-12-11'
   AND receiver_account_id = 'intents.near'
 GROUP BY block_date
 ORDER BY block_date
